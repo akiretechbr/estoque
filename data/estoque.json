@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:05:02.777Z",
+  "updatedAt": "2026-12-02T08:34:58.804Z",
   "summary": {
     "monitored": 113
   },
@@ -162,6 +162,14 @@
       "product": "Mouse Pad Gamer Dragon Extended 900 X 420mm Pcyes Pmd90x42 Colorido Dragon",
       "stock": 0,
       "minimum": 0,
+      "unit": "UN"
+    },
+    {
+      "id": "380356129",
+      "sku": "PIL-C1,5V-TOSHIB-LR14GCP",
+      "product": "PILHA ALCALINA C TOSHIBA LR14GCP C/2 (CAR/1)",
+      "stock": 5,
+      "minimum": 5,
       "unit": "UN"
     }
   ]
