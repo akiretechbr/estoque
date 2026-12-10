@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:26:59.747Z",
+  "updatedAt": "2026-12-10T01:42:12.234Z",
   "summary": {
     "monitored": 113
   },
@@ -32,6 +32,14 @@
       "id": "356004656",
       "sku": "FITA-DEM-ZEB-48X30-VINIK",
       "product": "FITA PARA DEMARCACAO DE SOLO ZEBRADA 48MM X 30M",
+      "stock": 0,
+      "minimum": 2,
+      "unit": "UN"
+    },
+    {
+      "id": "339829919",
+      "sku": "FON-AERO-VX350-350W",
+      "product": "Fonte Atx Aerocool 350wts Reais C/cooler 12cm Vx-350 Preto",
       "stock": 0,
       "minimum": 2,
       "unit": "UN"
@@ -82,14 +90,6 @@
       "product": "FITA PARA DEMARCACAO DE SOLO AMARELA 48MM X 30M",
       "stock": 2,
       "minimum": 3,
-      "unit": "UN"
-    },
-    {
-      "id": "339829919",
-      "sku": "FON-AERO-VX350-350W",
-      "product": "Fonte Atx Aerocool 350wts Reais C/cooler 12cm Vx-350 Preto",
-      "stock": 1,
-      "minimum": 2,
       "unit": "UN"
     },
     {
@@ -168,6 +168,14 @@
       "id": "341455916",
       "sku": "MP-PCY-900X420-DRAGON",
       "product": "Mouse Pad Gamer Dragon Extended 900 X 420mm Pcyes Pmd90x42 Colorido Dragon",
+      "stock": 0,
+      "minimum": 0,
+      "unit": "UN"
+    },
+    {
+      "id": "356004636",
+      "sku": "MULT-MAS830L-VINIK",
+      "product": "MULTIMETRO DIGITAL COM DATA HOLD 4 DIGITOS - MAS830L",
       "stock": 0,
       "minimum": 0,
       "unit": "UN"
