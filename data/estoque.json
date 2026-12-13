@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:04:43.794Z",
+  "updatedAt": "2026-12-13T02:41:57.962Z",
   "summary": {
     "monitored": 113
   },
@@ -10,6 +10,14 @@
       "product": "CON RJ45 MACHO CAT5E 201 FORTR (BLI/100)",
       "stock": 0,
       "minimum": 3,
+      "unit": "UN"
+    },
+    {
+      "id": "356004643",
+      "sku": "TON-AF10-CRT-AZUL",
+      "product": "AFINADOR CROMATICO DIGITAL AF10 AZUL",
+      "stock": 0,
+      "minimum": 2,
       "unit": "UN"
     },
     {
@@ -58,14 +66,6 @@
       "product": "PILHA ALCALINA C TOSHIBA LR14GCP C/2 (CAR/1)",
       "stock": 3,
       "minimum": 5,
-      "unit": "UN"
-    },
-    {
-      "id": "356004643",
-      "sku": "TON-AF10-CRT-AZUL",
-      "product": "AFINADOR CROMATICO DIGITAL AF10 AZUL",
-      "stock": 1,
-      "minimum": 2,
       "unit": "UN"
     },
     {
