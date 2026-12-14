@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T02:41:57.962Z",
+  "updatedAt": "2026-12-14T02:36:47.609Z",
   "summary": {
-    "monitored": 113
+    "monitored": 114
   },
   "lowStock": [
     {
@@ -58,14 +58,6 @@
       "product": "Fonte De Alimentação Gamer Fortrek Black 80 Plus White Hawk Atx 400w Bivolt Preto",
       "stock": 0,
       "minimum": 2,
-      "unit": "UN"
-    },
-    {
-      "id": "380356129",
-      "sku": "PIL-C1,5V-TOSHIB-LR14GCP",
-      "product": "PILHA ALCALINA C TOSHIBA LR14GCP C/2 (CAR/1)",
-      "stock": 3,
-      "minimum": 5,
       "unit": "UN"
     },
     {
