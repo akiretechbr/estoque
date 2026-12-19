@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:47:01.775Z",
+  "updatedAt": "2026-12-19T15:54:49.501Z",
   "summary": {
     "monitored": 114
   },
@@ -77,6 +77,14 @@
       "unit": "UN"
     },
     {
+      "id": "373395093",
+      "sku": "CAR-USB AA/AAA-TOSH-C/4AA",
+      "product": "CARREG PILHA USB AA/AAA TOSHIBA C/4AA",
+      "stock": 1,
+      "minimum": 2,
+      "unit": "UN"
+    },
+    {
       "id": "356004653",
       "sku": "FITA-DEM-AM-48X30-VINIK",
       "product": "FITA PARA DEMARCACAO DE SOLO AMARELA 48MM X 30M",
@@ -130,14 +138,6 @@
       "product": "30 Pilhas Aa Alcalina Panasonic (5 Cartelas) Power Alkaline",
       "stock": 0,
       "minimum": 0,
-      "unit": "UN"
-    },
-    {
-      "id": "373395093",
-      "sku": "CAR-USB AA/AAA-TOSH-C/4AA",
-      "product": "CARREG PILHA USB AA/AAA TOSHIBA C/4AA",
-      "stock": 2,
-      "minimum": 2,
       "unit": "UN"
     },
     {
