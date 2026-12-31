@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:10:47.443Z",
+  "updatedAt": "2026-12-31T18:35:10.691Z",
   "summary": {
     "monitored": 114
   },
@@ -138,6 +138,14 @@
       "product": "30 Pilhas Aa Alcalina Panasonic (5 Cartelas) Power Alkaline",
       "stock": 0,
       "minimum": 0,
+      "unit": "UN"
+    },
+    {
+      "id": "375511520",
+      "sku": "CAR-USB AA/AAA-TOSH-C/4AA2600",
+      "product": "CARREG PILHA AC AA/AAA TOSHIBA C/4AA",
+      "stock": 3,
+      "minimum": 3,
       "unit": "UN"
     },
     {
